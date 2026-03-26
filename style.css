@@ -1,0 +1,58 @@
+*{
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+}
+
+body{
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  height: 15vh;
+}
+
+header .logo {
+  color: rgb(29, 91, 91);
+  margin: 10px;
+}
+
+header .logo h1{
+  margin: 0px;
+}
+
+
+
+
+
+#spawn-button {
+  border: none;
+  background-color: rgb(74, 64, 139 );
+  padding: 13px;
+  border-radius: 6px;
+  margin: 10px;
+  color: antiquewhite;
+}
+
+header #spawn-button:active {
+  background-color: rgb(62, 54, 112);
+}
+
+
+
+
+
+header .main-section {
+  display: flex;
+  justify-content: space-between;
+  height: 10vh;
+  border-bottom: 1px solid rgb(226,226,226);
+  align-items: center;
+}
+
+header .sub-section {
+  height: 5vh;
+  color: rgb(167, 167, 167);
+  text-align: center;
+
+}
+
