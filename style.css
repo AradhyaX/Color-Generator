@@ -56,3 +56,8 @@ header .sub-section {
 
 }
 
+.colors-container div {
+  width: 25%;
+  height: 100%;
+  background-color: brown;
+}

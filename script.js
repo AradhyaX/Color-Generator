@@ -1,13 +1,15 @@
  const colorsContainers = document.querySelector('.colors-contianer')
  const spawnButton = document.querySelector('#spawn-button')
 
-let colorBlocks = ['','','','']
+let colorBlocks = ['a','b','c','d']
 
 function spawn(){
   console.log('spawn')
 
   colorBlocks.forEach(colorBlocks =>{
-  document.createElement('div')
+  const divElement = document.createElement('div')
+  divElement.textContent = colorBlocks
+  colorsContainers.append(divElement)
   })
 }
 
